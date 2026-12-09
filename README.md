@@ -108,7 +108,7 @@ Testzusammensetzung und Zahlen gelten für diese README; die eingefrorenen Reihe
 |---|---|
 | `.github/workflows/tests.yml` | CI: Push, Pull Request, wöchentlicher Canary |
 | `.gitignore` | venv, Caches, Streamlit-Secrets |
-| `.streamlit/config.toml` | Streamlit-Einstellungen (Port 11309, keine Nutzungsstatistik) |
+| `.streamlit/config.toml` | Streamlit-Einstellungen (keine Nutzungsstatistik) |
 | `app.py` | Streamlit-App (Experimente 1 bis 7, Annahmen, 📐-Expander) |
 | `modul_frisch.py` | Neu laden der Hilfsmodule nach einem Update (Kopie aus dem Portfolio) |
 | `requirements.txt`, `requirements-dev.txt` | Laufzeit-Bibliotheken (ungepinnt), dazu pytest |

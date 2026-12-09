@@ -71,8 +71,7 @@ def test_definitionen_der_readme():
     _has("Zeitfenster 1800 bis 7200 s")
     _has("24 **gepaarte** Läufe")
     assert R.fit_rate_time_window.__defaults__[:2] == (1800, 7200)
-    assert (ROOT / ".streamlit" / "config.toml").read_text(encoding="utf-8").count("11309") == 1
-    _has("Port 11309")
+    assert "port" not in (ROOT / ".streamlit" / "config.toml").read_text(encoding="utf-8")  # Streamlit Cloud prüft Port 8501
 
 
 def test_simulation_an_der_grenze():
