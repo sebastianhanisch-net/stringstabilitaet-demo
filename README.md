@@ -1,6 +1,6 @@
 # Stau ohne Engpass: IDM und Stringstabilität – Streamlit-Demo
 
-Die App ist noch nicht deployt; ihre Adresse wird `sebastianhanisch-stringstabilitaet-demo` sein, der Quelltext liegt in `github.com/sebastianhanisch-net/stringstabilitaet-demo`.
+Die App läuft unter https://sebastianhanisch-stringstabilitaet-demo.streamlit.app/, der Quelltext liegt in `github.com/sebastianhanisch-net/stringstabilitaet-demo`.
 
 Stück der Linie **Verkehrsfluss** in der „Konzepte“-Reihe der Website „Sebastian Hanisch – Operations Research und Machine Learning“. **Alle Daten sind erfunden, alle Parameter Annahmen; die Befunde sind Modellbefunde und sagen nichts über echte Straßen.**
 Vehikel ist ein Ring aus 40 gleichen Fahrern nach dem Intelligent-Driver-Modell (IDM, Treiber, Hennecke, Helbing 2000, Parameter der Tabelle I): ab welcher Nettolücke entsteht ohne Engpass von selbst eine **Stau-Welle**?
